@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio Alby Putra Basawan, atlet inline speed skating dari Kota Bandung."
+    />
+    <title>Alby Putra Basawan — Atlet Inline Speed Skating</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <div class="container nav">
+        <a href="#home" class="logo">Alby<span>.</span></a>
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Buka menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="menu" id="menu">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#achievement">Achievement</a>
+          <a href="#contact" class="btn btn-sm">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-text reveal">
+            <span class="badge">🛼 Atlet Inline Speed Skating</span>
+            <h1>Halo, saya <em>Alby Putra Basawan</em></h1>
+            <p>
+              Atlet inline speed skating asal Bogor. Mulai berlatih sejak
+              2020 dan terus mengejar kecepatan di setiap lintasan, dari
+              kejuaraan daerah sampai kejuaraan internasional.
+            </p>
+            <div class="actions">
+              <a href="#achievement" class="btn">Lihat Pencapaian</a>
+              <a href="#about" class="btn btn-outline">Tentang Saya</a>
+            </div>
+          </div>
+          <div class="hero-photo reveal">
+            <div class="photo-frame">
+              <span class="initials">AB</span>
+              <img
+                src="Assets/Foto Alby.jpeg"
+                alt="Alby Putra Basawan berlomba di lintasan inline speed skating"
+                onerror="this.remove()"
+              />
+            </div>
+            <div class="float-card">
+              <strong>Sejak 2020</strong
+              ><small>Aktif berlatih &amp; bertanding</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="container stats reveal">
+          <div class="stat">
+            <b data-count="6">0</b><span>Tahun berlatih sejak 2020</span>
+          </div>
+          <div class="stat">
+            <b data-count="10" data-suffix="+">0</b
+            ><span>Kompetisi diikuti</span>
+          </div>
+          <div class="stat">
+            <b data-count="11">0</b
+            ><span>Medali emas dari berbagai kejuaraan</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Tentang Saya</h2>
+            <p>Cerita singkat dan data diri.</p>
+          </div>
+          <div class="about-grid">
+            <div class="card reveal">
+              <h3>Perjalanan di lintasan</h3>
+              <p>
+                Saya Alby Putra Basawan, Atlet inline speed skating dari 
+                Bogor. Sejak 2020 saya rutin berlatih dan mengikuti berbagai
+                kejuaraan, mulai dari tingkat daerah hingga internasional. Bagi
+                saya, setiap lintasan adalah kesempatan untuk menjadi lebih
+                cepat dan lebih baik dari sebelumnya.
+              </p>
+              <p>
+                Selain berlatih, saya belajar tentang disiplin, kerja keras, dan
+                sportivitas yang menjadi bekal di dalam maupun di luar arena.
+              </p>
+            </div>
+            <div class="card reveal">
+              <h3>Data singkat</h3>
+              <ul class="info">
+                <li><span>Nama</span><b>Alby Putra Basawan</b></li>
+                <li><span>Asal</span><b>Bogor</b></li>
+                <li><span>Cabang</span><b>Inline Speed Skating</b></li>
+                <li><span>Aktif sejak</span><b>2020</b></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENT -->
+      <section class="section alt" id="achievement">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Achievement</h2>
+            <p>
+              Rekap hasil dan medali Alby dari berbagai kejuaraan inline speed
+              skating sejak 2025.
+            </p>
+          </div>
+          <div class="legend reveal">
+            <span><i class="dot r1"></i>Juara 1</span
+            ><span><i class="dot r2"></i>Juara 2</span
+            ><span><i class="dot r3"></i>Juara 3</span>
+          </div>
+          <div class="ach-list" id="achList"></div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <h2>Mari terhubung</h2>
+            <p class="muted">
+              Tertarik berkolaborasi, sponsor, atau sekadar menyapa? Kirim pesan
+              dan saya akan membalasnya.
+            </p>
+            <div class="socials">
+              <a
+                href="https://wa.me/6282123561798?text=Halo%20Alby%2C%20saya%20ingin%20menghubungi%20kamu."
+                target="_blank"
+                rel="noopener"
+                >WhatsApp · 0821-2356-1798</a
+              >
+              <a href="mailto:putrabasawan@gmail.com"
+                >Email · putrabasawan@gmail.com</a
+              >
+              <a
+                href="https://www.instagram.com/albyputrabasawan"
+                target="_blank"
+                rel="noopener"
+                >Instagram · @albyputrabasawan</a
+              >
+            </div>
+          </div>
+          <form class="card reveal" id="form" novalidate>
+            <label
+              >Nama<input id="fName" required placeholder="Nama Anda"
+            /></label>
+            <label
+              >Email<input
+                id="fEmail"
+                type="email"
+                required
+                placeholder="email@contoh.com"
+            /></label>
+            <label
+              >Pesan<textarea
+                id="fMsg"
+                rows="4"
+                required
+                placeholder="Tulis pesan..."
+              ></textarea>
+            </label>
+            <p class="form-note" id="formNote" role="status"></p>
+            <button class="btn" type="submit">Kirim Pesan</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        © <span id="year">2026</span> Alby Putra Basawan · Dibuat dengan
+        semangat kecepatan 🛼
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
