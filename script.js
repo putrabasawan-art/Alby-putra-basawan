@@ -98,8 +98,8 @@ const events = [
     place: "Botanical Park, BSD, Tangerang, Banten",
     results: [
       { r: 1, t: "Juara 1 Team Sprint 500M+D KU-D" },
-      { r: 2, t: "Juara 2 ITT 200m KU-D" },
-      { r: 2, t: "Juara 2 1000m KU-D" },
+      { r: 2, t: "Juara 2 ITT 200M KU-D" },
+      { r: 2, t: "Juara 2 1000M KU-D" },
     ],
   },
   {
@@ -107,10 +107,10 @@ const events = [
     title: "Piala Walikota Sukabumi 2025",
     place: "Sirkuit Sepatu Roda Lapang Merdeka, Kota Sukabumi",
     results: [
-      { r: 2, t: "Juara 2 Speed ITT 100m KU-D" },
+      { r: 2, t: "Juara 2 Speed ITT 100M KU-D" },
       { r: 2, t: "Juara 2 Team Sprint Mix" },
       { r: 2, t: "Juara 2 Relay Mix" },
-      { r: 3, t: "Juara 3 Speed 1000m KU-D" },
+      { r: 3, t: "Juara 3 Speed 1000M KU-D" },
     ],
   },
   {
@@ -119,9 +119,9 @@ const events = [
       "Botanical Park Inline Skate Series 2 International Open Championship 2025",
     place: "Botanical Park, BSD Kab. Tangerang, Banten",
     results: [
-      { r: 1, t: "Juara 1 Sprint 500m+D KU-D" },
-      { r: 1, t: "Juara 1 Sprint ITT 200m KU-D" },
-      { r: 1, t: "Juara 1 Relay 3.000m KU-D" },
+      { r: 1, t: "Juara 1 Sprint 500M+D KU-D" },
+      { r: 1, t: "Juara 1 Sprint ITT 200M KU-D" },
+      { r: 1, t: "Juara 1 Relay 3.000M KU-D" },
     ],
   },
 ];
