@@ -442,6 +442,155 @@ a {
   }
 }
 
+/* Filter medali */
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fff;
+  font:
+    600 0.9rem "Inter",
+    sans-serif;
+  color: var(--muted);
+  cursor: pointer;
+  transition: 0.2s;
+}
+.chip b {
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #eef1f6;
+  color: var(--text);
+}
+.chip:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 27, 45, 0.08);
+}
+.chip.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+.chip.active b {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
+.chip.r1.active {
+  background: #fbbf24;
+  border-color: #fbbf24;
+  color: #5c3d00;
+}
+.chip.r2.active {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+.chip.r3.active {
+  background: #ff6b2c;
+  border-color: #ff6b2c;
+}
+.filter-hint {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+.event.pop {
+  animation: pop 0.4s both;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 30px;
+}
+
+/* Urutan & tahun */
+.sortbtn {
+  display: inline-block;
+  margin: 6px 0 4px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px dashed #b9c7e6;
+  background: transparent;
+  color: var(--primary);
+  font:
+    600 0.82rem "Inter",
+    sans-serif;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.sortbtn:hover {
+  background: #eaf0ff;
+}
+.year {
+  font:
+    700 1.5rem "Poppins",
+    sans-serif;
+  margin: 14px 0 -4px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.year::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.year:first-child {
+  margin-top: 0;
+}
+/* Persiapan */
+.prep {
+  margin-top: 80px;
+}
+.prep-head {
+  margin-bottom: 32px;
+}
+.prep-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.prep-grid .card {
+  transition: 0.3s;
+}
+.prep-grid .card:hover {
+  transform: translateY(-4px);
+  border-color: #c9d8ff;
+}
+.prep-ico {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.prep-grid p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+@media (max-width: 860px) {
+  .prep-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Contact */
 .contact-grid {
   display: grid;

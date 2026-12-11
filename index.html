@@ -44,9 +44,9 @@
             <span class="badge">🛼 Atlet Inline Speed Skating</span>
             <h1>Halo, saya <em>Alby Putra Basawan</em></h1>
             <p>
-              Atlet inline speed skating asal Bogor. Mulai berlatih sejak
-              2020 dan terus mengejar kecepatan di setiap lintasan, dari
-              kejuaraan daerah sampai kejuaraan internasional.
+              Atlet inline speed skating asal Bogor. Mulai berlatih sejak 2020
+              dan terus mengejar kecepatan di setiap lintasan, dari kejuaraan
+              daerah sampai kejuaraan internasional.
             </p>
             <div class="actions">
               <a href="#achievement" class="btn">Lihat Pencapaian</a>
@@ -78,7 +78,7 @@
             ><span>Kompetisi diikuti</span>
           </div>
           <div class="stat">
-            <b data-count="11">0</b
+            <b data-count="13">0</b
             ><span>Medali emas dari berbagai kejuaraan</span>
           </div>
         </div>
@@ -95,11 +95,11 @@
             <div class="card reveal">
               <h3>Perjalanan di lintasan</h3>
               <p>
-                Saya Alby Putra Basawan, Atlet inline speed skating dari 
-                Bogor. Sejak 2020 saya rutin berlatih dan mengikuti berbagai
-                kejuaraan, mulai dari tingkat daerah hingga internasional. Bagi
-                saya, setiap lintasan adalah kesempatan untuk menjadi lebih
-                cepat dan lebih baik dari sebelumnya.
+                Saya Alby Putra Basawan, Atlet inline speed skating dari Bogor.
+                Sejak 2020 saya rutin berlatih dan mengikuti berbagai kejuaraan,
+                mulai dari tingkat daerah hingga internasional. Bagi saya,
+                setiap lintasan adalah kesempatan untuk menjadi lebih cepat dan
+                lebih baik dari sebelumnya.
               </p>
               <p>
                 Selain berlatih, saya belajar tentang disiplin, kerja keras, dan
@@ -116,6 +116,45 @@
               </ul>
             </div>
           </div>
+
+          <div class="prep">
+            <div class="section-head reveal prep-head">
+              <h2>Persiapan &amp; Pengalaman Bertanding</h2>
+              <p>Di balik setiap medali ada proses panjang di luar lintasan.</p>
+            </div>
+            <div class="prep-grid">
+              <article class="card reveal">
+                <div class="prep-ico">🏋️</div>
+                <h3>Latihan rutin</h3>
+                <p>
+                  Sejak 2020 saya berlatih secara rutin: teknik start dan
+                  tikungan, latihan kecepatan di lintasan, serta latihan fisik
+                  untuk kekuatan kaki dan daya tahan. Porsi latihan disesuaikan
+                  dengan nomor lomba yang di ikuti.
+                </p>
+              </article>
+              <article class="card reveal">
+                <div class="prep-ico">🎯</div>
+                <h3>Persiapan sebelum lomba</h3>
+                <p>
+                  Menjelang kejuaraan saya menjaga pola makan dan jam istirahat,
+                  memeriksa sepatu roda, dan bearing, mempelajari karakter
+                  lintasan, lalu melakukan pemanasan penuh sebelum start.
+                </p>
+              </article>
+              <article class="card reveal">
+                <div class="prep-ico">🏁</div>
+                <h3>Pengalaman bertanding</h3>
+                <p>
+                  Sepanjang 2025 sampai 2026 saya bertanding di Semarang,
+                  Bekasi, Medan, Jakarta, Malang, Tangerang, dan Sukabumi. Naik
+                  dari KU-D ke KU-Junior membuat lawan makin kuat dan tiap detik
+                  makin berarti. Nomor tim sprint dan relay mengajarkan saya
+                  kerja sama dan saling percaya.
+                </p>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -129,11 +168,36 @@
               skating sejak 2025.
             </p>
           </div>
-          <div class="legend reveal">
-            <span><i class="dot r1"></i>Juara 1</span
-            ><span><i class="dot r2"></i>Juara 2</span
-            ><span><i class="dot r3"></i>Juara 3</span>
+          <div
+            class="filters reveal"
+            id="filters"
+            role="group"
+            aria-label="Filter medali"
+          >
+            <button class="chip active" data-filter="all" aria-pressed="true">
+              Semua <b id="c-all"></b>
+            </button>
+            <button class="chip r1" data-filter="1" aria-pressed="false">
+              🥇 Juara 1 <b id="c-1"></b>
+            </button>
+            <button class="chip r2" data-filter="2" aria-pressed="false">
+              🥈 Juara 2 <b id="c-2"></b>
+            </button>
+            <button class="chip r3" data-filter="3" aria-pressed="false">
+              🥉 Juara 3 <b id="c-3"></b>
+            </button>
           </div>
+          <button
+            class="sortbtn reveal"
+            id="sortBtn"
+            type="button"
+            aria-label="Ubah urutan"
+          >
+            ↑ Terlama ke terbaru
+          </button>
+          <p class="filter-hint reveal" id="filterHint">
+            Klik medali untuk menyaring hasil.
+          </p>
           <div class="ach-list" id="achList"></div>
         </div>
       </section>
